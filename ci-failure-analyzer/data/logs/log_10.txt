@@ -1,0 +1,170 @@
+Started by an SCM change
+Running on agent-9 in /var/jenkins/workspace/reporting-engine
+[Pipeline] Start of Pipeline
+[Pipeline] node
+ > git fetch --tags --force --progress -- https://git.acme.internal/platform/reporting-engine.git
+Checking out Revision 9f3c2a1e7b (refs/remotes/origin/feature/refunds)
+Commit message: "Bump dependencies"
+[INFO] Nothing to compile - all classes are up to date
+added 1243 packages, and audited 1244 packages in 38s
+[Pipeline] // stage
+[WARNING] Parameter 'localRepository' is deprecated
+[INFO] Nothing to compile - all classes are up to date
+[Pipeline] // stage
+[Pipeline] // stage
+[INFO] Downloading from nexus: https://nexus.acme.internal/repository/maven-public/org/apache/commons/commons-lang3/3.12.0/commons-lang3-3.12.0.pom
+[Pipeline] // stage
++ echo 'Running stage'
+[INFO] Downloaded from nexus: https://nexus.acme.internal/repository/maven-public/com/google/guava/guava/32.1.2-jre/guava-32.1.2-jre.jar (3.0 MB at 12 MB/s)
+npm WARN deprecated inflight@1.0.6: This module is not supported
+[INFO] Copying 4 resources
+[Pipeline] { (Build)
+[INFO] Copying 4 resources
+[INFO] Nothing to compile - all classes are up to date
+[Pipeline] { (Build)
+[INFO] Downloaded from nexus: https://nexus.acme.internal/repository/maven-public/com/google/guava/guava/32.1.2-jre/guava-32.1.2-jre.jar (3.0 MB at 12 MB/s)
+[INFO] --- maven-resources-plugin:3.3.1:resources (default-resources) ---
+[INFO] Copying 4 resources
+[INFO] --- maven-resources-plugin:3.3.1:resources (default-resources) ---
+[Pipeline] }
+[INFO] Downloaded from nexus: https://nexus.acme.internal/repository/maven-public/com/google/guava/guava/32.1.2-jre/guava-32.1.2-jre.jar (3.0 MB at 12 MB/s)
+[INFO] --- maven-resources-plugin:3.3.1:resources (default-resources) ---
+[INFO] Downloading from nexus: https://nexus.acme.internal/repository/maven-public/org/apache/commons/commons-lang3/3.12.0/commons-lang3-3.12.0.pom
+[WARNING] Parameter 'localRepository' is deprecated
+[Pipeline] sh
++ echo 'Running stage'
+[Pipeline] // stage
+[Pipeline] sh
+[INFO] Nothing to compile - all classes are up to date
+[INFO] Downloading from nexus: https://nexus.acme.internal/repository/maven-public/org/apache/commons/commons-lang3/3.12.0/commons-lang3-3.12.0.pom
+[INFO] Copying 4 resources
+[INFO] Nothing to compile - all classes are up to date
++ echo 'Running stage'
+[INFO] Nothing to compile - all classes are up to date
++ echo 'Running stage'
+added 1243 packages, and audited 1244 packages in 38s
+[Pipeline] sh
+[INFO] Downloaded from nexus: https://nexus.acme.internal/repository/maven-public/com/google/guava/guava/32.1.2-jre/guava-32.1.2-jre.jar (3.0 MB at 12 MB/s)
+[Pipeline] { (Build)
+[INFO] Copying 4 resources
+[INFO] Nothing to compile - all classes are up to date
+npm WARN deprecated inflight@1.0.6: This module is not supported
+npm WARN deprecated inflight@1.0.6: This module is not supported
+[Pipeline] { (Build)
+[Pipeline] // stage
+[Pipeline] { (Build)
+npm WARN deprecated inflight@1.0.6: This module is not supported
+[INFO] Copying 4 resources
+[WARNING] Parameter 'localRepository' is deprecated
+[INFO] Downloaded from nexus: https://nexus.acme.internal/repository/maven-public/com/google/guava/guava/32.1.2-jre/guava-32.1.2-jre.jar (3.0 MB at 12 MB/s)
+[Pipeline] }
+[INFO] Copying 4 resources
+[Pipeline] { (Build)
+[INFO] --- maven-resources-plugin:3.3.1:resources (default-resources) ---
+[INFO] Nothing to compile - all classes are up to date
+added 1243 packages, and audited 1244 packages in 38s
+[INFO] --- maven-resources-plugin:3.3.1:resources (default-resources) ---
+[INFO] Downloaded from nexus: https://nexus.acme.internal/repository/maven-public/com/google/guava/guava/32.1.2-jre/guava-32.1.2-jre.jar (3.0 MB at 12 MB/s)
+[INFO] Downloading from nexus: https://nexus.acme.internal/repository/maven-public/org/apache/commons/commons-lang3/3.12.0/commons-lang3-3.12.0.pom
+[INFO] --- maven-resources-plugin:3.3.1:resources (default-resources) ---
+npm WARN deprecated inflight@1.0.6: This module is not supported
+[INFO] Nothing to compile - all classes are up to date
+[Pipeline] // stage
++ echo 'Running stage'
+added 1243 packages, and audited 1244 packages in 38s
+[Pipeline] // stage
+[INFO] Nothing to compile - all classes are up to date
+[Pipeline] sh
+[INFO] Downloaded from nexus: https://nexus.acme.internal/repository/maven-public/com/google/guava/guava/32.1.2-jre/guava-32.1.2-jre.jar (3.0 MB at 12 MB/s)
+[Pipeline] sh
++ echo 'Running stage'
+[INFO] Nothing to compile - all classes are up to date
++ echo 'Running stage'
+[WARNING] Parameter 'localRepository' is deprecated
+[INFO] Nothing to compile - all classes are up to date
+[Pipeline] }
+[Pipeline] }
+[Pipeline] sh
+[Pipeline] sh
+[INFO] Downloaded from nexus: https://nexus.acme.internal/repository/maven-public/com/google/guava/guava/32.1.2-jre/guava-32.1.2-jre.jar (3.0 MB at 12 MB/s)
+[Pipeline] // stage
+[INFO] Downloading from nexus: https://nexus.acme.internal/repository/maven-public/org/apache/commons/commons-lang3/3.12.0/commons-lang3-3.12.0.pom
+[WARNING] Parameter 'localRepository' is deprecated
++ echo 'Running stage'
+[WARNING] The requested profile "ci" could not be activated because it does not exist.
+[Pipeline] // stage
+[INFO] Nothing to compile - all classes are up to date
+[INFO] Downloading from nexus: https://nexus.acme.internal/repository/maven-public/org/apache/commons/commons-lang3/3.12.0/commons-lang3-3.12.0.pom
+[INFO] Downloaded from nexus: https://nexus.acme.internal/repository/maven-public/com/google/guava/guava/32.1.2-jre/guava-32.1.2-jre.jar (3.0 MB at 12 MB/s)
+[INFO] Copying 4 resources
+[Pipeline] { (Build)
+added 1243 packages, and audited 1244 packages in 38s
+added 1243 packages, and audited 1244 packages in 38s
+[Pipeline] // stage
+[INFO] Downloading from nexus: https://nexus.acme.internal/repository/maven-public/org/apache/commons/commons-lang3/3.12.0/commons-lang3-3.12.0.pom
+npm WARN deprecated inflight@1.0.6: This module is not supported
+[Pipeline] { (Build)
+added 1243 packages, and audited 1244 packages in 38s
+[INFO] Nothing to compile - all classes are up to date
+[Pipeline] // stage
+[INFO] Downloading from nexus: https://nexus.acme.internal/repository/maven-public/org/apache/commons/commons-lang3/3.12.0/commons-lang3-3.12.0.pom
+npm WARN deprecated inflight@1.0.6: This module is not supported
+npm WARN deprecated inflight@1.0.6: This module is not supported
+[INFO] --- maven-resources-plugin:3.3.1:resources (default-resources) ---
+[Pipeline] sh
+[Pipeline] }
+[Pipeline] { (Build)
+[Pipeline] sh
+[INFO] Nothing to compile - all classes are up to date
+[INFO] --- maven-resources-plugin:3.3.1:resources (default-resources) ---
+[Pipeline] // stage
+[WARNING] Parameter 'localRepository' is deprecated
+[Pipeline] { (Build)
+added 1243 packages, and audited 1244 packages in 38s
+[Pipeline] sh
+[INFO] Downloaded from nexus: https://nexus.acme.internal/repository/maven-public/com/google/guava/guava/32.1.2-jre/guava-32.1.2-jre.jar (3.0 MB at 12 MB/s)
+[Pipeline] sh
+[WARNING] The requested profile "ci" could not be activated because it does not exist.
+[WARNING] Parameter 'localRepository' is deprecated
+[WARNING] The requested profile "ci" could not be activated because it does not exist.
+[WARNING] The requested profile "ci" could not be activated because it does not exist.
+[Pipeline] { (Build)
+[INFO] Downloaded from nexus: https://nexus.acme.internal/repository/maven-public/com/google/guava/guava/32.1.2-jre/guava-32.1.2-jre.jar (3.0 MB at 12 MB/s)
+added 1243 packages, and audited 1244 packages in 38s
+[INFO] --- maven-resources-plugin:3.3.1:resources (default-resources) ---
+[WARNING] The requested profile "ci" could not be activated because it does not exist.
+[WARNING] Parameter 'localRepository' is deprecated
++ echo 'Running stage'
+[Pipeline] sh
+[INFO] Nothing to compile - all classes are up to date
+[Pipeline] { (Build)
+[WARNING] Parameter 'localRepository' is deprecated
+added 1243 packages, and audited 1244 packages in 38s
+npm WARN deprecated inflight@1.0.6: This module is not supported
+[Pipeline] }
+[INFO] Downloading from nexus: https://nexus.acme.internal/repository/maven-public/org/apache/commons/commons-lang3/3.12.0/commons-lang3-3.12.0.pom
+[Pipeline] sh
+[INFO] Downloaded from nexus: https://nexus.acme.internal/repository/maven-public/com/google/guava/guava/32.1.2-jre/guava-32.1.2-jre.jar (3.0 MB at 12 MB/s)
+[WARNING] The requested profile "ci" could not be activated because it does not exist.
+[INFO] Nothing to compile - all classes are up to date
+[WARNING] The requested profile "ci" could not be activated because it does not exist.
+[INFO] Downloaded from nexus: https://nexus.acme.internal/repository/maven-public/com/google/guava/guava/32.1.2-jre/guava-32.1.2-jre.jar (3.0 MB at 12 MB/s)
+npm WARN deprecated inflight@1.0.6: This module is not supported
+[WARNING] Parameter 'localRepository' is deprecated
+added 1243 packages, and audited 1244 packages in 38s
+[Pipeline] }
+added 1243 packages, and audited 1244 packages in 38s
+[INFO] Downloading from nexus: https://nexus.acme.internal/repository/maven-public/org/apache/commons/commons-lang3/3.12.0/commons-lang3-3.12.0.pom
+[Pipeline] { (Build)
+added 1243 packages, and audited 1244 packages in 38s
+[Pipeline] }
+[INFO] Running com.acme.reports.ArchiveIT
+Build timed out (after 60 minutes). Marking the build as aborted.
+Build was aborted
+[Pipeline] // stage
+[Pipeline] stage
+[Pipeline] { (Declarative: Post Actions)
+[Pipeline] cleanWs
+[WS-CLEANUP] Deleting project workspace...
+[Pipeline] End of Pipeline
+Finished: FAILURE

@@ -1,0 +1,113 @@
+Started by an SCM change
+Running on agent-7 in /var/jenkins/workspace/payments-service
+[Pipeline] Start of Pipeline
+[Pipeline] node
+ > git fetch --tags --force --progress -- https://git.acme.internal/platform/payments-service.git
+Checking out Revision 9f3c2a1e7b (refs/remotes/origin/main)
+Commit message: "Fix rounding in totals"
+npm WARN deprecated inflight@1.0.6: This module is not supported
+npm WARN deprecated inflight@1.0.6: This module is not supported
+[INFO] --- maven-resources-plugin:3.3.1:resources (default-resources) ---
+[WARNING] Parameter 'localRepository' is deprecated
+[INFO] Downloading from nexus: https://nexus.acme.internal/repository/maven-public/org/apache/commons/commons-lang3/3.12.0/commons-lang3-3.12.0.pom
+[INFO] --- maven-resources-plugin:3.3.1:resources (default-resources) ---
++ echo 'Running stage'
+[WARNING] The requested profile "ci" could not be activated because it does not exist.
+npm WARN deprecated inflight@1.0.6: This module is not supported
+[WARNING] Parameter 'localRepository' is deprecated
+npm WARN deprecated inflight@1.0.6: This module is not supported
+[Pipeline] { (Build)
+added 1243 packages, and audited 1244 packages in 38s
++ echo 'Running stage'
+npm WARN deprecated inflight@1.0.6: This module is not supported
+[INFO] Copying 4 resources
+[INFO] Nothing to compile - all classes are up to date
+[INFO] --- maven-resources-plugin:3.3.1:resources (default-resources) ---
+npm WARN deprecated inflight@1.0.6: This module is not supported
++ echo 'Running stage'
+[INFO] Downloaded from nexus: https://nexus.acme.internal/repository/maven-public/com/google/guava/guava/32.1.2-jre/guava-32.1.2-jre.jar (3.0 MB at 12 MB/s)
+[WARNING] Parameter 'localRepository' is deprecated
+added 1243 packages, and audited 1244 packages in 38s
+[INFO] Downloading from nexus: https://nexus.acme.internal/repository/maven-public/org/apache/commons/commons-lang3/3.12.0/commons-lang3-3.12.0.pom
+added 1243 packages, and audited 1244 packages in 38s
+[Pipeline] sh
+[INFO] Copying 4 resources
+[INFO] Copying 4 resources
+added 1243 packages, and audited 1244 packages in 38s
+[Pipeline] sh
+[WARNING] The requested profile "ci" could not be activated because it does not exist.
+[INFO] Nothing to compile - all classes are up to date
+added 1243 packages, and audited 1244 packages in 38s
+npm WARN deprecated inflight@1.0.6: This module is not supported
+added 1243 packages, and audited 1244 packages in 38s
+[INFO] Copying 4 resources
+[INFO] Copying 4 resources
+[INFO] Downloading from nexus: https://nexus.acme.internal/repository/maven-public/org/apache/commons/commons-lang3/3.12.0/commons-lang3-3.12.0.pom
+[Pipeline] { (Build)
+[INFO] Copying 4 resources
+[WARNING] Parameter 'localRepository' is deprecated
+[WARNING] The requested profile "ci" could not be activated because it does not exist.
+[INFO] Nothing to compile - all classes are up to date
+added 1243 packages, and audited 1244 packages in 38s
+[INFO] Downloaded from nexus: https://nexus.acme.internal/repository/maven-public/com/google/guava/guava/32.1.2-jre/guava-32.1.2-jre.jar (3.0 MB at 12 MB/s)
+npm WARN deprecated inflight@1.0.6: This module is not supported
+[INFO] Nothing to compile - all classes are up to date
+[WARNING] The requested profile "ci" could not be activated because it does not exist.
+[Pipeline] { (Build)
+[Pipeline] }
+[WARNING] Parameter 'localRepository' is deprecated
+[Pipeline] { (Build)
+added 1243 packages, and audited 1244 packages in 38s
+[Pipeline] }
+[WARNING] The requested profile "ci" could not be activated because it does not exist.
+[INFO] Downloading from nexus: https://nexus.acme.internal/repository/maven-public/org/apache/commons/commons-lang3/3.12.0/commons-lang3-3.12.0.pom
+[INFO] Downloaded from nexus: https://nexus.acme.internal/repository/maven-public/com/google/guava/guava/32.1.2-jre/guava-32.1.2-jre.jar (3.0 MB at 12 MB/s)
+[INFO] Nothing to compile - all classes are up to date
+[INFO] --- maven-resources-plugin:3.3.1:resources (default-resources) ---
+[Pipeline] // stage
+[INFO] Downloading from nexus: https://nexus.acme.internal/repository/maven-public/org/apache/commons/commons-lang3/3.12.0/commons-lang3-3.12.0.pom
+[INFO] Downloaded from nexus: https://nexus.acme.internal/repository/maven-public/com/google/guava/guava/32.1.2-jre/guava-32.1.2-jre.jar (3.0 MB at 12 MB/s)
+[Pipeline] // stage
+[WARNING] Parameter 'localRepository' is deprecated
+[WARNING] The requested profile "ci" could not be activated because it does not exist.
++ echo 'Running stage'
+npm WARN deprecated inflight@1.0.6: This module is not supported
+[WARNING] The requested profile "ci" could not be activated because it does not exist.
+[WARNING] Parameter 'localRepository' is deprecated
+[Pipeline] // stage
+[Pipeline] }
+[INFO] Downloaded from nexus: https://nexus.acme.internal/repository/maven-public/com/google/guava/guava/32.1.2-jre/guava-32.1.2-jre.jar (3.0 MB at 12 MB/s)
+[WARNING] Parameter 'localRepository' is deprecated
+[Pipeline] // stage
+[INFO] Copying 4 resources
+[INFO] Nothing to compile - all classes are up to date
+[INFO] Downloading from nexus: https://nexus.acme.internal/repository/maven-public/org/apache/commons/commons-lang3/3.12.0/commons-lang3-3.12.0.pom
++ echo 'Running stage'
+[WARNING] Parameter 'localRepository' is deprecated
+[INFO] Downloading from nexus: https://nexus.acme.internal/repository/maven-public/org/apache/commons/commons-lang3/3.12.0/commons-lang3-3.12.0.pom
+[Pipeline] }
+npm WARN deprecated inflight@1.0.6: This module is not supported
+[Pipeline] }
+[Pipeline] { (Build)
++ echo 'Running stage'
++ echo 'Running stage'
++ echo 'Running stage'
+[Pipeline] { (Build)
+[INFO] Copying 4 resources
+[WARNING] The requested profile "ci" could not be activated because it does not exist.
+[WARNING] Parameter 'localRepository' is deprecated
+[INFO] Downloaded from nexus: https://nexus.acme.internal/repository/maven-public/com/google/guava/guava/32.1.2-jre/guava-32.1.2-jre.jar (3.0 MB at 12 MB/s)
+[Pipeline] { (Build)
+[WARNING] The requested profile "ci" could not be activated because it does not exist.
+[Pipeline] // stage
+[WARNING] The requested profile "ci" could not be activated because it does not exist.
+[ERROR] Failed to execute goal on project payments-service: Could not resolve dependencies for project com.acme:payments-service:jar:1.4.2
+[ERROR] Could not find artifact com.acme:shared-utils:jar:2.1.0 in nexus (https://nexus.acme.internal/repository/maven-public/)
+[INFO] BUILD FAILURE
+[Pipeline] // stage
+[Pipeline] stage
+[Pipeline] { (Declarative: Post Actions)
+[Pipeline] cleanWs
+[WS-CLEANUP] Deleting project workspace...
+[Pipeline] End of Pipeline
+Finished: FAILURE

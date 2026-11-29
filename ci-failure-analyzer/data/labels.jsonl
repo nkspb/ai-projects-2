@@ -1,0 +1,15 @@
+{"file": "log_01.txt", "category": "compile_error", "key_line": "[ERROR] /src/main/java/com/acme/payments/PaymentService.java:[42,17] cannot find symbol"}
+{"file": "log_02.txt", "category": "compile_error", "key_line": "src/api/client.ts(18,5): error TS2322: Type 'string' is not assignable to type 'number'."}
+{"file": "log_03.txt", "category": "test_failure", "key_line": "[ERROR]   PaymentServiceTest.shouldRejectNegativeAmount:57 expected:<400> but was:<200>"}
+{"file": "log_04.txt", "category": "test_failure", "key_line": "FAILED tests/test_orders.py::test_create_order - assert 500 == 201"}
+{"file": "log_05.txt", "category": "dependency_error", "key_line": "[ERROR] Could not find artifact com.acme:shared-utils:jar:2.1.0 in nexus (https://nexus.acme.internal/repository/maven-public/)"}
+{"file": "log_06.txt", "category": "dependency_error", "key_line": "npm ERR! Could not resolve dependency: peer react@\"^17.0.0\" from react-datepicker@4.8.0"}
+{"file": "log_07.txt", "category": "out_of_memory", "key_line": "Exception in thread \"main\" java.lang.OutOfMemoryError: Java heap space"}
+{"file": "log_08.txt", "category": "out_of_memory", "key_line": "script returned exit code 137"}
+{"file": "log_09.txt", "category": "timeout", "key_line": "Cancelling nested steps due to timeout"}
+{"file": "log_10.txt", "category": "timeout", "key_line": "Build timed out (after 60 minutes). Marking the build as aborted."}
+{"file": "log_11.txt", "category": "credentials_error", "key_line": "fatal: Authentication failed for 'https://git.acme.internal/platform/shared-config.git/'"}
+{"file": "log_12.txt", "category": "credentials_error", "key_line": "unauthorized: authentication required"}
+{"file": "log_13.txt", "category": "network_error", "key_line": "curl: (6) Could not resolve host: artifacts.acme.internal"}
+{"file": "log_14.txt", "category": "network_error", "key_line": "Error response from daemon: Get \"https://registry.acme.internal/v2/\": dial tcp 10.0.4.12:443: connect: connection refused"}
+{"file": "log_15.txt", "category": "test_failure", "key_line": "FAILED tests/test_refunds.py::test_partial_refund - KeyError: 'refund_id'"}
