@@ -13,3 +13,5 @@
 {"file": "log_13.txt", "category": "network_error", "key_line": "curl: (6) Could not resolve host: artifacts.acme.internal"}
 {"file": "log_14.txt", "category": "network_error", "key_line": "Error response from daemon: Get \"https://registry.acme.internal/v2/\": dial tcp 10.0.4.12:443: connect: connection refused"}
 {"file": "log_15.txt", "category": "test_failure", "key_line": "FAILED tests/test_refunds.py::test_partial_refund - KeyError: 'refund_id'"}
+{"file": "log_16.txt", "category": "infrastructure_error", "key_line": "tar: build-artifacts.tar.gz: Cannot write: No space left on device"}
+{"file": "log_17.txt", "category": "infrastructure_error", "key_line": "Agent went offline during the build"}

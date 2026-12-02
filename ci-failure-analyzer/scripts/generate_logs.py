@@ -149,6 +149,18 @@ SCENARIOS = [
         "=================== 1 failed, 71 passed in 15.02s ===================",
         "script returned exit code 1",
     ], "key_line": "FAILED tests/test_refunds.py::test_partial_refund - KeyError: 'refund_id'"},
+    {"category": "infrastructure_error", "job": "reporting-engine", "lines": [
+        "+ tar -czf build-artifacts.tar.gz target/",
+        "tar: build-artifacts.tar.gz: Cannot write: No space left on device",
+        "tar: Error is not recoverable: exiting now",
+        "script returned exit code 2",
+    ], "key_line": "tar: build-artifacts.tar.gz: Cannot write: No space left on device"},
+    {"category": "infrastructure_error", "job": "payments-service", "lines": [
+        "[INFO] Building payments-service",
+        "Agent went offline during the build",
+        "java.nio.channels.ClosedChannelException",
+        "ERROR: Unable to continue execution on the disconnected agent",
+    ], "key_line": "Agent went offline during the build"},
 ]
 
 
