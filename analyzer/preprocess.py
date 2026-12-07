@@ -55,3 +55,26 @@ def build_ranges(signal_lines, total, context, tail):
         else:
             merged.append((start, end))
     return merged
+
+def estimate_tokens(text):
+    return len(text) // 4
+
+def preprocess(log_text, context=3, tail=20, max_tokens=1500):
+    # Clean the full log file contents from ANSI color characters
+    lines = clean(log_text)
+    if not lines:
+        return ""
+
+    windows = build_ranges(find_signal_lines(lines), len(lines), context, tail)
+    
+    chunks = ["\n".join(lines[start:end]) for start, end in windows]
+
+    kept, used = [], 0
+
+    for chunk in reversed(chunks):
+        cost = estimate_tokens(chunk)
+        if kept and used + cost > max_tokens:
+            break
+        kept.insert(0, chunk)
+        used += cost
+    return "\n...\n".join(kept)
