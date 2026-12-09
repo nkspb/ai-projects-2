@@ -46,6 +46,7 @@ def build_ranges(signal_lines, total, context, tail):
     # This way the merging loop processes ranges in log order
     ranges.sort()
 
+    print(f"[DEBUG] ranges: {ranges}")
     merged = [ranges[0]]
 
     for start, end in ranges[1:]:
@@ -60,7 +61,8 @@ def estimate_tokens(text):
     return len(text) // 4
 
 def preprocess(log_text, context=3, tail=20, max_tokens=1500):
-    # Clean the full log file contents from ANSI color characters
+    # Clean the full log file contents from ANSI color characters 
+    # and convert it to a list of strings
     lines = clean(log_text)
     if not lines:
         return ""
