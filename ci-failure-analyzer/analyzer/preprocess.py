@@ -46,7 +46,6 @@ def build_ranges(signal_lines, total, context, tail):
     # This way the merging loop processes ranges in log order
     ranges.sort()
 
-    print(f"[DEBUG] ranges: {ranges}")
     merged = [ranges[0]]
 
     for start, end in ranges[1:]:

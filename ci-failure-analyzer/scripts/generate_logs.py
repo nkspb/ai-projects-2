@@ -54,7 +54,7 @@ FOOTER = [
 # The actual failures. key_line = the single most important line a human
 # would point at. category = what we expect the analyzer to answer.
 SCENARIOS = [
-    {"category": "compile_error", "job": "payments-service", "lines": [
+    {"category": "compile_error", "job": "payments-service", "post_noise": True, "lines": [
         "[ERROR] COMPILATION ERROR :",
         "[ERROR] /src/main/java/com/acme/payments/PaymentService.java:[42,17] cannot find symbol",
         "[ERROR]   symbol:   method validateAmount(java.math.BigDecimal)",
@@ -102,7 +102,7 @@ SCENARIOS = [
         "\tat com.acme.reports.ExportBuffer.grow(ExportBuffer.java:88)",
         "[ERROR] The forked VM terminated without properly saying goodbye. VM crash or System.exit called?",
     ], "key_line": "Exception in thread \"main\" java.lang.OutOfMemoryError: Java heap space"},
-    {"category": "out_of_memory", "job": "web-portal", "lines": [
+    {"category": "out_of_memory", "job": "web-portal", "post_noise": True, "lines": [
         "> webpack --mode production",
         "/bin/sh: line 1:  4312 Killed                  npm run build",
         "script returned exit code 137",
@@ -142,7 +142,7 @@ SCENARIOS = [
         "script returned exit code 1",
     ], "key_line": "Error response from daemon: Get \"https://registry.acme.internal/v2/\": dial tcp 10.0.4.12:443: connect: connection refused"},
     # A tricky one: a harmless [ERROR] appears early, the real cause comes later.
-    {"category": "test_failure", "job": "orders-api", "red_herring": [
+    {"category": "test_failure", "job": "orders-api", "post_noise": True, "red_herring": [
         "[ERROR] Failed to send build metrics to statsd.acme.internal:8125, ignoring",
     ], "lines": [
         "FAILED tests/test_refunds.py::test_partial_refund - KeyError: 'refund_id'",
@@ -180,6 +180,8 @@ def build_log(scenario):
     lines += scenario.get("red_herring", [])
     lines += noise(20, 60)
     lines += scenario["lines"]
+    if scenario.get("post_noise", False):
+        lines += noise(80, 150)
     lines += FOOTER
     return "\n".join(lines) + "\n"
 

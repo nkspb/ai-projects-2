@@ -15,7 +15,7 @@ for label in labels:
     raw = (DATA / "logs" / label["file"]).read_text()
     short = preprocess(raw)
     ok = label["key_line"] in short
-    kept += ok
+    kept += ok # count of labels found in short preprocessed log
     print(
         f"{label['file']:<12} "
         f"{len(raw.splitlines()):>4} -> {len(short.splitlines()):>3} "
@@ -23,5 +23,6 @@ for label in labels:
         f"{'yes' if ok else 'NO'}"
     )
 
+# Here print shows how many log files contained label in their critical lines (short)
 print(f"\nKey line kept in {kept}/{len(labels)} logs")
 
