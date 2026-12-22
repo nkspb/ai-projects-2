@@ -8,7 +8,7 @@ SIGNAL = re.compile(
     re.IGNORECASE,
 )
 
-WARNING = re.compile(r"^\s*(\[WARNING\]|npw WARN)")
+WARNING = re.compile(r"^\s*(\[WARNING\]|npm WARN)")
 
 ANSI = re.compile(r"\x1b\[[0-9;]*m")
 
